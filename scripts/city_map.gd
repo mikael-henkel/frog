@@ -95,7 +95,7 @@ static func draw_mini(on: Control) -> void:
 	var from := you - MINI / 2.0
 	on.draw_rect(box.grow(1.0), Color.BLACK)
 	on.draw_rect(box, OUTSIDE)
-	var whole := Rect2(Vector2.ZERO, Vector2(map.bounds().size))
+	var whole := Rect2(Vector2.ZERO, texture(map).get_size())  # map.bounds() percorre tudo: caro demais aqui
 	var seen := whole.intersection(Rect2(from, MINI))
 	if seen.has_area():
 		on.draw_texture_rect_region(texture(map), Rect2(box.position + seen.position - from, seen.size), seen)
@@ -137,7 +137,7 @@ func _process(delta: float) -> void:
 
 
 func _frame() -> Rect2:
-	var size := Vector2(Game.level.map.bounds().size) + Vector2(PANEL, 0)
+	var size := texture(Game.level.map).get_size() + Vector2(PANEL, 0)
 	return Rect2(((box.get_viewport_rect().size - size) / 2.0).round(), size)
 
 
@@ -152,7 +152,7 @@ func _layout() -> void:
 func _draw_box() -> void:
 	var font := box.get_theme_default_font()
 	var r := _frame()
-	var plan := Rect2(r.position, Vector2(Game.level.map.bounds().size))
+	var plan := Rect2(r.position, texture(Game.level.map).get_size())
 	box.draw_rect(Rect2(Vector2.ZERO, box.get_viewport_rect().size), Color(0, 0, 0, 0.7))
 	box.draw_rect(r.grow(4.0), Color("15181b"))
 	box.draw_rect(r.grow(4.0), MenuList.ON, false, 1.0)
