@@ -1,0 +1,278 @@
+{
+	"version": 1,
+	"name": "Cópia da fase de teste",
+	"next": "",
+	"floor": [
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+		"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+	],
+	"struct": [
+		"################################################",
+		"#..........#.................#.................#",
+		"#..........#.................#.................#",
+		"#..........###################.................#",
+		"#..........#.................#.................#",
+		"#..........D.................#.................#",
+		"#..........D.................#.................#",
+		"#..........#.................#.................#",
+		"#..........#.................#.................#",
+		"#..........#.................#.................#",
+		"#####DD#####.................######DD###########",
+		"#..............................................#",
+		"#..............................................#",
+		"#................#######DD######...............#",
+		"#................#.............#...............#",
+		"#................#.............#...............#",
+		"#................#.............#...............#",
+		"###########DD#####.............#...............#",
+		"#.........#......#.............#####DD##########",
+		"#.........#......#.............#...............#",
+		"#.................######..######...............#",
+		"#..............................................#",
+		"################################################"
+	],
+	"things": [
+		{
+			"t": "mesa",
+			"x": 3,
+			"y": 3,
+			"w": 3,
+			"h": 2
+		},
+		{
+			"t": "mesa",
+			"x": 34,
+			"y": 3,
+			"w": 3,
+			"h": 2
+		},
+		{
+			"t": "mesa",
+			"x": 17,
+			"y": 5,
+			"w": 3,
+			"h": 2
+		},
+		{
+			"t": "mesa",
+			"x": 22,
+			"y": 5,
+			"w": 3,
+			"h": 2
+		},
+		{
+			"t": "mesa",
+			"x": 34,
+			"y": 7,
+			"w": 3,
+			"h": 2
+		},
+		{
+			"t": "mesa",
+			"x": 16,
+			"y": 8,
+			"w": 3,
+			"h": 2
+		},
+		{
+			"t": "mesa",
+			"x": 22,
+			"y": 8,
+			"w": 3,
+			"h": 2
+		},
+		{
+			"t": "mesa",
+			"x": 6,
+			"y": 13,
+			"w": 2,
+			"h": 3
+		},
+		{
+			"t": "mesa",
+			"x": 41,
+			"y": 13,
+			"w": 2,
+			"h": 3
+		},
+		{
+			"t": "mesa",
+			"x": 22,
+			"y": 15,
+			"w": 4,
+			"h": 2
+		},
+		{
+			"t": "fogao",
+			"x": 43,
+			"y": 1
+		},
+		{
+			"t": "fogao",
+			"x": 44,
+			"y": 1
+		},
+		{
+			"t": "faca",
+			"x": 35,
+			"y": 3
+		},
+		{
+			"t": "cadeira",
+			"x": 33,
+			"y": 4
+		},
+		{
+			"t": "cadeira",
+			"x": 37,
+			"y": 4
+		},
+		{
+			"t": "garrafa",
+			"x": 18,
+			"y": 5
+		},
+		{
+			"t": "garrafa",
+			"x": 24,
+			"y": 5
+		},
+		{
+			"t": "cadeira",
+			"x": 3,
+			"y": 6
+		},
+		{
+			"t": "cadeira",
+			"x": 15,
+			"y": 6
+		},
+		{
+			"t": "cadeira",
+			"x": 25,
+			"y": 6
+		},
+		{
+			"t": "guarda",
+			"x": 37,
+			"y": 6,
+			"dir": 0
+		},
+		{
+			"t": "ronda",
+			"x": 5,
+			"y": 7
+		},
+		{
+			"t": "garrafa",
+			"x": 16,
+			"y": 8
+		},
+		{
+			"t": "cadeira",
+			"x": 26,
+			"y": 8
+		},
+		{
+			"t": "garrafa",
+			"x": 35,
+			"y": 8
+		},
+		{
+			"t": "cadeira",
+			"x": 14,
+			"y": 9
+		},
+		{
+			"t": "ronda",
+			"x": 39,
+			"y": 9
+		},
+		{
+			"t": "ronda",
+			"x": 20,
+			"y": 10
+		},
+		{
+			"t": "fogao",
+			"x": 18,
+			"y": 14
+		},
+		{
+			"t": "cadeira",
+			"x": 11,
+			"y": 15
+		},
+		{
+			"t": "faca",
+			"x": 24,
+			"y": 15
+		},
+		{
+			"t": "guarda",
+			"x": 27,
+			"y": 16,
+			"dir": 4
+		},
+		{
+			"t": "guarda",
+			"x": 36,
+			"y": 16,
+			"dir": 6
+		},
+		{
+			"t": "cadeira",
+			"x": 22,
+			"y": 18
+		},
+		{
+			"t": "cadeira",
+			"x": 25,
+			"y": 18
+		},
+		{
+			"t": "jogador",
+			"x": 3,
+			"y": 19
+		},
+		{
+			"t": "guarda",
+			"x": 23,
+			"y": 19,
+			"dir": 0
+		},
+		{
+			"t": "cadeira",
+			"x": 39,
+			"y": 20
+		},
+		{
+			"t": "saida",
+			"x": 1,
+			"y": 21,
+			"w": 2,
+			"h": 1
+		}
+	]
+}

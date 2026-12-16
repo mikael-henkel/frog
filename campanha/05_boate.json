@@ -1,0 +1,282 @@
+{
+	"version": 1,
+	"name": "Boate",
+	"next": "",
+	"floor": [
+		"        mmmmmmmmmmmmmmmmmmmmmmmbbbbbbbbbb",
+		"        mmmmmmmmmmmmmmmmmmmmmmmbbbbbbbbbb",
+		"        mmmmmmmmmmmmmmmmmmmmmmmbbbbbbbbbb",
+		"        mmmmmmmmmmmmmmmmmmmmmmmbbbbbbbbbb",
+		"        mmmmmmmmmmmmmmmmmmmmmmmbbbbbbbbbb",
+		"        mmmmmmmmmmmmmmmmmmmmmmmbbbbbbbbbb",
+		"        rrrrrrrrrrrrrrrrrrrrrrrbbbbbbbbbb",
+		"        rrrrrrrrrrrrrrrrrrrrrrrbbbbbbbbbb",
+		"cccccccccrrrrrrrrrrrrrrrrrrrrrrbbbbbbbbbb",
+		"cccccccccrrrrrrrrrrrrrrrrrrrrrrbbbbbbbbbb",
+		"cccccccccrrrrraaaaaaaaaaarrrrrrbbbbbbbbbb",
+		"cccccccccrrrrraaaaaaaaaaarrrrrrbbbbbbbbbb",
+		"cccccccccrrrrraaaaaaaaaaarrrrrrbbbbbbbbbb",
+		"cccccccccrrrrraaaaaaaaaaarrrrrrrrrrrrrrrr",
+		"cccccccccrrrrraaaaaaaaaaarrrrrrrrrrrrrrrr",
+		"cccccccccrrrrraaaaaaaaaaarrrrrrrrrrrrrrrr",
+		"cccccccccrrrrraaaaaaaaaaarrrrrrrrrrrrrrrr",
+		"cccccccccrrrrraaaaaaaaaaarrrrrrrrrrrrrrrr",
+		"cccccccccrrrrraaaaaaaaaaarrrrrrrrrrrrrrrr",
+		"cccccccccrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+		"cccccccccrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+		"        rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+		"        rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+		"        aaaaaaaaaaaaaaaaaaaaaaa          ",
+		"        aaaaaaaaaaaaaaaaaaaaaaa          ",
+		"        aaaaaaaaaaaaaaaaaaaaaaa          ",
+		"        aaaaaaaaaaaaaaaaaaaaaaa          ",
+		"        aaaaaaaaaaaaaaaaaaaaaaa          ",
+		"        aaaaaaaaaaaaaaaaaaaaaaa          "
+	],
+	"struct": [
+		"........#################################",
+		"........#.........#...........#.........#",
+		"........#.........D...........#.........#",
+		"........#.........D...........#.........#",
+		"........#.........#...........#.........#",
+		"........#.........#...........#.........#",
+		"........####DD##########DD#####.........#",
+		"........#.....................#.........#",
+		"#########.....................D.........#",
+		"#.......#.....................D.........#",
+		"#.......#.....................#.........#",
+		"#.......#.....................#.........#",
+		"#.......#.....................####DD#####",
+		"#.......D.....................#.........#",
+		"#.......D.....................#.........#",
+		"#.......#.....................#.........#",
+		"#.......#.....................D.........#",
+		"#.......#.....................D.........#",
+		"#.......#.....................#.........#",
+		"#.......#.....................#.........#",
+		"#########.....................#.........#",
+		"........#.....................#.........#",
+		"........####DD############DD#############",
+		"........#.....................#..........",
+		"........#.....................#..........",
+		"........#.....................#..........",
+		"........#.....................#..........",
+		"........#.....................#..........",
+		"........#######################.........."
+	],
+	"things": [
+		{
+			"t": "jogador",
+			"x": 2,
+			"y": 18
+		},
+		{
+			"t": "mesa",
+			"x": 3,
+			"y": 11,
+			"w": 2,
+			"h": 3
+		},
+		{
+			"t": "guarda",
+			"x": 6,
+			"y": 9,
+			"dir": 6
+		},
+		{
+			"t": "mesa",
+			"x": 10,
+			"y": 8,
+			"w": 2,
+			"h": 3
+		},
+		{
+			"t": "mesa",
+			"x": 10,
+			"y": 17,
+			"w": 2,
+			"h": 3
+		},
+		{
+			"t": "mesa",
+			"x": 27,
+			"y": 9,
+			"w": 2,
+			"h": 3
+		},
+		{
+			"t": "mesa",
+			"x": 26,
+			"y": 18,
+			"w": 2,
+			"h": 2
+		},
+		{
+			"t": "mesa",
+			"x": 18,
+			"y": 20,
+			"w": 4,
+			"h": 1
+		},
+		{
+			"t": "cadeira",
+			"x": 13,
+			"y": 8
+		},
+		{
+			"t": "cadeira",
+			"x": 13,
+			"y": 20
+		},
+		{
+			"t": "cadeira",
+			"x": 25,
+			"y": 20
+		},
+		{
+			"t": "cadeira",
+			"x": 22,
+			"y": 8
+		},
+		{
+			"t": "garrafa",
+			"x": 19,
+			"y": 20
+		},
+		{
+			"t": "garrafa",
+			"x": 10,
+			"y": 9
+		},
+		{
+			"t": "garrafa",
+			"x": 27,
+			"y": 10
+		},
+		{
+			"t": "guarda",
+			"x": 19,
+			"y": 14,
+			"dir": 4
+		},
+		{
+			"t": "ronda",
+			"x": 22,
+			"y": 11
+		},
+		{
+			"t": "ronda",
+			"x": 16,
+			"y": 17
+		},
+		{
+			"t": "guarda",
+			"x": 28,
+			"y": 20,
+			"dir": 6
+		},
+		{
+			"t": "mesa",
+			"x": 11,
+			"y": 2,
+			"w": 3,
+			"h": 2
+		},
+		{
+			"t": "guarda",
+			"x": 16,
+			"y": 4,
+			"dir": 4
+		},
+		{
+			"t": "faca",
+			"x": 12,
+			"y": 2
+		},
+		{
+			"t": "mesa",
+			"x": 22,
+			"y": 2,
+			"w": 3,
+			"h": 2
+		},
+		{
+			"t": "guarda",
+			"x": 27,
+			"y": 2,
+			"dir": 2
+		},
+		{
+			"t": "garrafa",
+			"x": 23,
+			"y": 2
+		},
+		{
+			"t": "fogao",
+			"x": 32,
+			"y": 1
+		},
+		{
+			"t": "fogao",
+			"x": 33,
+			"y": 1
+		},
+		{
+			"t": "mesa",
+			"x": 35,
+			"y": 5,
+			"w": 2,
+			"h": 3
+		},
+		{
+			"t": "guarda",
+			"x": 38,
+			"y": 9,
+			"dir": 4
+		},
+		{
+			"t": "mesa",
+			"x": 33,
+			"y": 15,
+			"w": 2,
+			"h": 3
+		},
+		{
+			"t": "guarda",
+			"x": 38,
+			"y": 14,
+			"dir": 2
+		},
+		{
+			"t": "guarda",
+			"x": 36,
+			"y": 20,
+			"dir": 4
+		},
+		{
+			"t": "guarda",
+			"x": 20,
+			"y": 25,
+			"dir": 6
+		},
+		{
+			"t": "mesa",
+			"x": 14,
+			"y": 25,
+			"w": 3,
+			"h": 1
+		},
+		{
+			"t": "pente",
+			"x": 28,
+			"y": 26
+		},
+		{
+			"t": "saida",
+			"x": 38,
+			"y": 19,
+			"w": 2,
+			"h": 2
+		}
+	]
+}

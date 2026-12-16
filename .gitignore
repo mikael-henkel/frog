@@ -1,0 +1,10 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Arte de outro jogo, só referência local: não publicar
+/sprites /
+*HLM1*
+
+# Configuração desta máquina
+/.mcp.json
